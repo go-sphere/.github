@@ -33,7 +33,7 @@ Start modular monolithic, scale to microservices. Define once in Protobuf, gener
 | [telegram-bot](https://github.com/go-sphere/telegram-bot) | [![CI](https://github.com/go-sphere/telegram-bot/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/telegram-bot/actions/workflows/build.yml) | [![Tag](https://img.shields.io/github/v/tag/go-sphere/telegram-bot?sort=semver)](https://github.com/go-sphere/telegram-bot/tags) |
 | [wecom-aibot-go-sdk](https://github.com/go-sphere/wecom-aibot-go-sdk) | [![CI](https://github.com/go-sphere/wecom-aibot-go-sdk/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/wecom-aibot-go-sdk/actions/workflows/build.yml) | [![Tag](https://img.shields.io/github/v/tag/go-sphere/wecom-aibot-go-sdk?sort=semver)](https://github.com/go-sphere/wecom-aibot-go-sdk/tags) |
 | [weixin-api](https://github.com/go-sphere/weixin-api) | [![CI](https://github.com/go-sphere/weixin-api/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/weixin-api/actions/workflows/build.yml) | — |
-| [workspace](https://github.com/go-sphere/workspace) | [![layout-drift](https://github.com/go-sphere/workspace/actions/workflows/layout-drift.yml/badge.svg?branch=master)](https://github.com/go-sphere/workspace/actions/workflows/layout-drift.yml) | — |
+| [workspace](https://github.com/go-sphere/workspace) | — | — |
 
 </details>
 
