@@ -60,6 +60,7 @@ These work without Sphere:
 - [go-sphere.github.io](https://github.com/go-sphere/go-sphere.github.io) - Source of the [documentation site](https://go-sphere.github.io/).
 - [skills](https://github.com/go-sphere/skills) - Agent skills for building and maintaining Sphere projects and Go code.
 - [expo-skills](https://github.com/go-sphere/expo-skills) - Agent skills for building and releasing Expo apps.
+- [image-skills](https://github.com/go-sphere/image-skills) - Agent skills that make image assets for games, apps, and websites.
 
 ## CI status
 
