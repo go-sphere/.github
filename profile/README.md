@@ -6,8 +6,65 @@
 
 Start modular monolithic, scale to microservices. Define once in Protobuf, generate Go handlers, HTTP routing, client SDKs, OpenAPI docs, and TypeScript bindings from a single source of truth. Complete code generation toolchain with structured error handling and developer-friendly CLI tools.
 
+## Quick start
+
+```shell
+go install github.com/go-sphere/sphere-cli@latest
+sphere-cli create
+```
+
+The wizard asks for a template, a project name, and a module path. Read the [documentation](https://go-sphere.github.io/) next.
+
+## Core
+
+- [sphere](https://github.com/go-sphere/sphere) - Service runtime: task lifecycle, HTTP handlers and middleware, auth, cache, storage, and logging.
+- [httpx](https://github.com/go-sphere/httpx) - One HTTP interface for `net/http` (`stdx`, the default), Gin, Echo, Fiber, and Hertz.
+- [x](https://github.com/go-sphere/x) - Larger modules whose API may still change: job scheduling, message queues, search, captcha, and a caching reverse proxy.
+
+## Project templates
+
+- [sphere-cli](https://github.com/go-sphere/sphere-cli) - Creates a project from one of the templates below.
+- [sphere-layout](https://github.com/go-sphere/sphere-layout) - Default template, with Ent and a dashboard API.
+- [sphere-simple-layout](https://github.com/go-sphere/sphere-simple-layout) - Smallest template, for lightweight services.
+- [sphere-bun-layout](https://github.com/go-sphere/sphere-bun-layout) - Template with Bun instead of Ent.
+- [sphere-telegram-layout](https://github.com/go-sphere/sphere-telegram-layout) - Ent template with a Telegram bot.
+
+## Protobuf
+
+Options you import in `.proto` files, published to the Buf Schema Registry:
+
+- [binding](https://github.com/go-sphere/binding) ([buf.build](https://buf.build/go-sphere/binding)) - Where each request field comes from: path, query, header, form, or body.
+- [errors](https://github.com/go-sphere/errors) ([buf.build](https://buf.build/go-sphere/errors)) - HTTP status and message of enum-based errors.
+- [options](https://github.com/go-sphere/options) ([buf.build](https://buf.build/go-sphere/options)) - Extra metadata on RPC methods.
+
+Plugins that generate Go code:
+
+- [protoc-gen-sphere](https://github.com/go-sphere/protoc-gen-sphere) - HTTP handlers and routes from `google.api.http` annotations.
+- [protoc-gen-sphere-binding](https://github.com/go-sphere/protoc-gen-sphere-binding) - Binding tags on the generated Go structs.
+- [protoc-gen-sphere-errors](https://github.com/go-sphere/protoc-gen-sphere-errors) - Go errors from proto enums.
+- [protoc-gen-route](https://github.com/go-sphere/protoc-gen-route) - Routes for other transports, such as bot commands.
+
+## Libraries and SDKs
+
+These work without Sphere:
+
+- [confstore](https://github.com/go-sphere/confstore) - Typed configuration loading from files, HTTP, and other providers.
+- [jsoncompressor](https://github.com/go-sphere/jsoncompressor) - Encodes structs as JSON arrays of values, without the field names.
+- [entc-extensions](https://github.com/go-sphere/entc-extensions) - Ent code generators: `entproto`, `entconv`, and `entcrud`.
+- [telegram-bot](https://github.com/go-sphere/telegram-bot) - Helpers for Telegram bots and Mini App authentication.
+- [wecom-aibot-go-sdk](https://github.com/go-sphere/wecom-aibot-go-sdk) - WeCom (Enterprise WeChat) AI bot SDK over WebSocket.
+- [weixin-api](https://github.com/go-sphere/weixin-api) - Typed client for the WeChat server APIs.
+
+## Docs and agent skills
+
+- [go-sphere.github.io](https://github.com/go-sphere/go-sphere.github.io) - Source of the [documentation site](https://go-sphere.github.io/).
+- [skills](https://github.com/go-sphere/skills) - Agent skills for building and maintaining Sphere projects and Go code.
+- [expo-skills](https://github.com/go-sphere/expo-skills) - Agent skills for building and releasing Expo apps.
+
+## CI status
+
 <details>
-<summary><strong>CI status</strong></summary>
+<summary><strong>All repositories</strong></summary>
 
 | Repository | Status | Latest tag |
 | --- | --- | --- |
@@ -15,6 +72,7 @@ Start modular monolithic, scale to microservices. Define once in Protobuf, gener
 | [confstore](https://github.com/go-sphere/confstore) | [![CI](https://github.com/go-sphere/confstore/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/confstore/actions/workflows/build.yml) | [![Tag](https://img.shields.io/github/v/tag/go-sphere/confstore?sort=semver)](https://github.com/go-sphere/confstore/tags) |
 | [entc-extensions](https://github.com/go-sphere/entc-extensions) | [![CI](https://github.com/go-sphere/entc-extensions/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/entc-extensions/actions/workflows/build.yml) | [![Tag](https://img.shields.io/github/v/tag/go-sphere/entc-extensions?sort=semver)](https://github.com/go-sphere/entc-extensions/tags) |
 | [errors](https://github.com/go-sphere/errors) | [![CI](https://github.com/go-sphere/errors/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/errors/actions/workflows/build.yml) | [![Tag](https://img.shields.io/github/v/tag/go-sphere/errors?sort=semver)](https://github.com/go-sphere/errors/tags) |
+| [expo-skills](https://github.com/go-sphere/expo-skills) | [![CI](https://github.com/go-sphere/expo-skills/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/go-sphere/expo-skills/actions/workflows/ci.yml) | — |
 | [go-sphere.github.io](https://github.com/go-sphere/go-sphere.github.io) | [![Build and deploy](https://github.com/go-sphere/go-sphere.github.io/actions/workflows/hugo.yaml/badge.svg?branch=master)](https://github.com/go-sphere/go-sphere.github.io/actions/workflows/hugo.yaml) | — |
 | [httpx](https://github.com/go-sphere/httpx) | [![CI](https://github.com/go-sphere/httpx/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/httpx/actions/workflows/build.yml) | [![Tag](https://img.shields.io/github/v/tag/go-sphere/httpx?sort=semver)](https://github.com/go-sphere/httpx/tags) |
 | [jsoncompressor](https://github.com/go-sphere/jsoncompressor) | [![CI](https://github.com/go-sphere/jsoncompressor/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/jsoncompressor/actions/workflows/build.yml) | [![Tag](https://img.shields.io/github/v/tag/go-sphere/jsoncompressor?sort=semver)](https://github.com/go-sphere/jsoncompressor/tags) |
@@ -32,44 +90,7 @@ Start modular monolithic, scale to microservices. Define once in Protobuf, gener
 | [sphere-telegram-layout](https://github.com/go-sphere/sphere-telegram-layout) | [![CI](https://github.com/go-sphere/sphere-telegram-layout/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/sphere-telegram-layout/actions/workflows/build.yml) | — |
 | [telegram-bot](https://github.com/go-sphere/telegram-bot) | [![CI](https://github.com/go-sphere/telegram-bot/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/telegram-bot/actions/workflows/build.yml) | [![Tag](https://img.shields.io/github/v/tag/go-sphere/telegram-bot?sort=semver)](https://github.com/go-sphere/telegram-bot/tags) |
 | [wecom-aibot-go-sdk](https://github.com/go-sphere/wecom-aibot-go-sdk) | [![CI](https://github.com/go-sphere/wecom-aibot-go-sdk/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/wecom-aibot-go-sdk/actions/workflows/build.yml) | [![Tag](https://img.shields.io/github/v/tag/go-sphere/wecom-aibot-go-sdk?sort=semver)](https://github.com/go-sphere/wecom-aibot-go-sdk/tags) |
-| [weixin-api](https://github.com/go-sphere/weixin-api) | [![CI](https://github.com/go-sphere/weixin-api/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/weixin-api/actions/workflows/build.yml) | — |
-| [workspace](https://github.com/go-sphere/workspace) | — | — |
+| [weixin-api](https://github.com/go-sphere/weixin-api) | [![CI](https://github.com/go-sphere/weixin-api/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/weixin-api/actions/workflows/build.yml) | [![Tag](https://img.shields.io/github/v/tag/go-sphere/weixin-api?sort=semver)](https://github.com/go-sphere/weixin-api/tags) |
+| [x](https://github.com/go-sphere/x) | [![CI](https://github.com/go-sphere/x/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/x/actions/workflows/build.yml) | — |
 
 </details>
-
-## core
-- [sphere](https://github.com/go-sphere/sphere) - Core library: task lifecycle, HTTP server conventions, and pluggable cache / MQ / storage / search backends.
-- [httpx](https://github.com/go-sphere/httpx) - Unified HTTP abstraction (`stdx` net/http engine plus `ginx`, `echox`, `fiberx`, and `hertzx` adapters).
-
-## libraries
-- [confstore](https://github.com/go-sphere/confstore) - Lightweight typed configuration loader combining pluggable providers and codecs.
-- [jsoncompressor](https://github.com/go-sphere/jsoncompressor) - Compresses JSON structs into value arrays while preserving field order for round-trip decoding.
-
-## layout
-- [`sphere-layout`](https://github.com/go-sphere/sphere-layout) : Default sphere project layout template with `ent` as ORM.
-- [`sphere-simple-layout`](https://github.com/go-sphere/sphere-simple-layout) : A simplified version of the Sphere project layout template.
-- [`sphere-bun-layout`](https://github.com/go-sphere/sphere-bun-layout) : A layout template with `bun` as ORM.
-- [`sphere-telegram-layout`](https://github.com/go-sphere/sphere-telegram-layout) : The default Ent layout with a Telegram Bot lifecycle example.
-
-## protobuf
-- [errors](https://buf.build/go-sphere/errors)
-- [options](https://buf.build/go-sphere/options)
-- [binding](https://buf.build/go-sphere/binding)
-
-## toolchains
-- [sphere-cli](https://github.com/go-sphere/sphere-cli) - A command-line tool designed to streamline the development of Sphere projects.
-- [entc-extensions](https://github.com/go-sphere/entc-extensions) - Ent codegen extensions (`entproto`, `entconv`, `entcrud`).
-- [protoc-gen-route](https://github.com/go-sphere/protoc-gen-route) - A protoc plugin that generates routing code from `.proto` files.
-- [protoc-gen-sphere](https://github.com/go-sphere/protoc-gen-sphere) - A protoc plugin that generates HTTP server code from `.proto` files.
-- [protoc-gen-sphere-binding](https://github.com/go-sphere/protoc-gen-sphere-binding) - A protoc plugin that generates Go struct tags for Sphere binding from `.proto` files.
-- [protoc-gen-sphere-errors](https://github.com/go-sphere/protoc-gen-sphere-errors) - A protoc plugin that generates error handling code from `.proto` files.
-
-## platform sdks
-- [telegram-bot](https://github.com/go-sphere/telegram-bot) - Go helpers for building Telegram bots and authenticating Telegram Mini Apps.
-- [wecom-aibot-go-sdk](https://github.com/go-sphere/wecom-aibot-go-sdk) - WeCom (Enterprise WeChat) intelligent bot Go SDK over WebSocket.
-- [weixin-api](https://github.com/go-sphere/weixin-api) - Typed Go client suite for WeChat server APIs (Mini Program and Official Account).
-
-## docs & tooling
-- [go-sphere.github.io](https://github.com/go-sphere/go-sphere.github.io) - Official Sphere documentation site ([go-sphere.github.io](https://go-sphere.github.io/)).
-- [skills](https://github.com/go-sphere/skills) - Agent skills for designing, building, and maintaining Sphere projects and Go codebases.
-- [workspace](https://github.com/go-sphere/workspace) - Organization workspace tooling, root Makefile, agent guide, and cross-layout drift checks.
