@@ -26,7 +26,7 @@ The wizard asks for a template, a project name, and a module path. Read the [doc
 - [sphere-cli](https://github.com/go-sphere/sphere-cli) - Creates a project from one of the templates below.
 - [sphere-layout](https://github.com/go-sphere/sphere-layout) - Default template, with Ent and a dashboard API.
 - [sphere-simple-layout](https://github.com/go-sphere/sphere-simple-layout) - Smallest template, for lightweight services.
-- [sphere-bun-layout](https://github.com/go-sphere/sphere-bun-layout) - Template with Bun instead of Ent.
+- [sphere-orm-layout](https://github.com/go-sphere/sphere-orm-layout) - Template with [protent](https://github.com/go-sphere/protent) instead of Ent.
 - [sphere-telegram-layout](https://github.com/go-sphere/sphere-telegram-layout) - Ent template with a Telegram bot.
 
 ## Protobuf
@@ -84,7 +84,7 @@ These work without Sphere:
 | [protoc-gen-sphere-errors](https://github.com/go-sphere/protoc-gen-sphere-errors) | [![CI](https://github.com/go-sphere/protoc-gen-sphere-errors/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/protoc-gen-sphere-errors/actions/workflows/build.yml) | [![Tag](https://img.shields.io/github/v/tag/go-sphere/protoc-gen-sphere-errors?sort=semver)](https://github.com/go-sphere/protoc-gen-sphere-errors/tags) |
 | [skills](https://github.com/go-sphere/skills) | [![CI](https://github.com/go-sphere/skills/actions/workflows/test.yml/badge.svg?branch=master)](https://github.com/go-sphere/skills/actions/workflows/test.yml) | — |
 | [sphere](https://github.com/go-sphere/sphere) | [![CI](https://github.com/go-sphere/sphere/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/sphere/actions/workflows/build.yml) | [![Tag](https://img.shields.io/github/v/tag/go-sphere/sphere?sort=semver)](https://github.com/go-sphere/sphere/tags) |
-| [sphere-bun-layout](https://github.com/go-sphere/sphere-bun-layout) | [![CI](https://github.com/go-sphere/sphere-bun-layout/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/sphere-bun-layout/actions/workflows/build.yml) | — |
+| [sphere-orm-layout](https://github.com/go-sphere/sphere-orm-layout) | [![CI](https://github.com/go-sphere/sphere-orm-layout/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/sphere-orm-layout/actions/workflows/build.yml) | — |
 | [sphere-cli](https://github.com/go-sphere/sphere-cli) | [![CI](https://github.com/go-sphere/sphere-cli/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/sphere-cli/actions/workflows/build.yml) | [![Tag](https://img.shields.io/github/v/tag/go-sphere/sphere-cli?sort=semver)](https://github.com/go-sphere/sphere-cli/tags) |
 | [sphere-layout](https://github.com/go-sphere/sphere-layout) | [![CI](https://github.com/go-sphere/sphere-layout/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/sphere-layout/actions/workflows/build.yml) | — |
 | [sphere-simple-layout](https://github.com/go-sphere/sphere-simple-layout) | [![CI](https://github.com/go-sphere/sphere-simple-layout/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/go-sphere/sphere-simple-layout/actions/workflows/build.yml) | — |
